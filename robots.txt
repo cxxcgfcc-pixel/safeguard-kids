@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cxxcgfcc-pixel.github.io/safeguard-kids/sitemap.xml
